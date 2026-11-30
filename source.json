@@ -4,8 +4,13 @@
   "version": "v4.0.1",
   "commit_sha": "0efd6166067d9c59d89c710fab4f79fb066f8985",
   "url": "https://github.com/nick-fields/assert-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/nick-fields/assert-action/v4.0.1/sha256-9e2463fb0e9f6236a75e7d2ab8eb29409a1e714127a5a561c5c425c845bb5fc0.tar.gz",
+    "sha256": "9e2463fb0e9f6236a75e7d2ab8eb29409a1e714127a5a561c5c425c845bb5fc0",
+    "size_bytes": 241440
+  }
 }
